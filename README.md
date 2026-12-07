@@ -1,2 +1,2 @@
 # Turtle-Project
-#My Turtle Project Game (I Made This By My Self)
+#This is a game you can see for boredom you cannot play it the computer does
